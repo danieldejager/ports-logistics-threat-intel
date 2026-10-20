@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ports & Logistics Threat Intel Brief — 21 Oct 2026</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f6f8; font-family:Arial, Helvetica, sans-serif; color:#1a1a1a;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f6f8;">
+    <tr>
+      <td align="center" style="padding:24px 12px;">
+        <table role="presentation" width="640" cellpadding="0" cellspacing="0" style="max-width:640px; background-color:#ffffff; border:1px solid #e0e4e8;">
+
+          <!-- Header -->
+          <tr>
+            <td style="background-color:#003366; color:#ffffff; padding:20px 24px;">
+              <div style="font-size:18px; font-weight:bold; letter-spacing:0.3px;">Ports & Logistics</div>
+              <div style="font-size:14px; opacity:0.9; margin-top:2px;">Daily Threat Intel Brief</div>
+              <div style="font-size:13px; margin-top:8px;">21 October 2026</div>
+            </td>
+          </tr>
+
+          <!-- TLDR -->
+          <tr>
+            <td style="padding:20px 24px 8px 24px;">
+              <div style="background-color:#e8f0fe; border-left:4px solid #003366; padding:14px 16px;">
+                <div style="font-size:13px; font-weight:bold; color:#003366; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:6px;">TLDR</div>
+                <div style="font-size:14px; line-height:1.5;">
+                  CISA and partners issued a joint advisory on 20 October on SafePay ransomware, among the most active groups in 2026 with over 600 victims across critical infrastructure in multiple regions including North America, South America, Europe and Australia. Siemens confirmed active exploitation of a DLL side-loading vulnerability in Siemens Software Center via ClickFix campaigns. No confirmed publication of data from the n0n maritime extortion claims after the 19 October deadline, and no new actively exploited high-severity CVEs in terminal operating systems or core PLC platforms meeting the reporting threshold.
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <!-- Detailed Items Header -->
+          <tr>
+            <td style="padding:16px 24px 4px 24px;">
+              <div style="font-size:15px; font-weight:bold; color:#003366; border-bottom:1px solid #e0e4e8; padding-bottom:6px;">Detailed Items</div>
+            </td>
+          </tr>
+
+          <!-- Item 1 -->
+          <tr>
+            <td style="padding:12px 24px;">
+              <div style="font-size:14px; font-weight:bold; color:#1a1a1a; margin-bottom:4px;">SafePay ransomware joint advisory</div>
+              <div style="font-size:13px; line-height:1.5; color:#333;">
+                <strong>Threat actor:</strong> SafePay ransomware group<br>
+                <strong>Targets:</strong> Businesses and critical infrastructure in North America, South America, Europe and Australia<br>
+                <strong>Date:</strong> Advisory 20 October 2026 (FBI, CISA, US Secret Service and partners)<br>
+                <strong>Impact:</strong> Encryption, data exfiltration and ransom; at least 600 victims since August 2024<br>
+                <strong>TTPs:</strong> Phishing, credential brute force, exploitation of older vulns (Cisco ASA/FTD CVE-2020-3259 & CVE-2023-20269; Veeam CVE-2023-27532 & CVE-2024-40711; SonicWall CVE-2024-40766), living-off-the-land (PsExec, WinRM), security tool disablement, hybrid ChaCha20+RSA encryption (.SafePay)<br>
+                <strong>Relevance:</strong> High for ports, terminals, and logistics operators relying on edge devices, remote access and backup infrastructure.<br>
+                <strong>Actions:</strong> Patch edge devices promptly; enforce MFA on remote access; restrict administrative tools; hunt published IOCs.
+              </div>
+            </td>
+          </tr>
+
+          <!-- Item 2 -->
+          <tr>
+            <td style="padding:4px 24px 12px 24px;">
+              <div style="font-size:14px; font-weight:bold; color:#1a1a1a; margin-bottom:4px;">Siemens Software Center active exploitation</div>
+              <div style="font-size:13px; line-height:1.5; color:#333;">
+                <strong>Threat actor:</strong> Romulus multi-platform ClickFix campaign<br>
+                <strong>Target:</strong> Windows systems running vulnerable Siemens Software Center<br>
+                <strong>Date:</strong> Exploitation confirmed by Siemens ProductCERT 19 October 2026 (initial advisory 15 October)<br>
+                <strong>Impact:</strong> Arbitrary code execution via DLL side-loading of a signed Siemens binary with attacker-supplied DLLs<br>
+                <strong>TTPs:</strong> ClickFix social engineering (paste-and-execute), delivery of signed executable + malicious DLLs outside official channels<br>
+                <strong>Relevance:</strong> Relevant to OT, automation and engineering environments in terminals and warehouses where Siemens software distribution tools may be present.<br>
+                <strong>Actions:</strong> Update to version 4.0.9.8 or later (auto-applies on next launch). Block IP 96.62.218.59 and domain wizardexpensive.com. Hunt for SiemensSoftwareCenter.exe from unexpected AppData locations.
+              </div>
+            </td>
+          </tr>
+
+          <!-- Siemens EOL Callout -->
+          <tr>
+            <td style="padding:4px 24px 16px 24px;">
+              <div style="background-color:#fff8e6; border-left:4px solid #d97706; padding:12px 14px; font-size:13px; line-height:1.5;">
+                <strong style="color:#92400e;">Note — Siemens S3 and S7-300/400 series</strong><br>
+                These platforms have been end-of-life for a very long time with no vendor patch path. The S7comm protocol has no authentication, so any network reachability to the PLC equals full read/write access to memory, setpoints and stop/start capability. Internet-exposed or poorly segmented instances present immediate full control risk.
+              </div>
+            </td>
+          </tr>
+
+          <!-- Watch Items -->
+          <tr>
+            <td style="padding:8px 24px 20px 24px;">
+              <div style="font-size:15px; font-weight:bold; color:#003366; border-bottom:1px solid #e0e4e8; padding-bottom:6px; margin-bottom:8px;">Watch Items</div>
+              <div style="font-size:13px; line-height:1.5; color:#333;">
+                Monitor n0n leak sites for any post-19 October publication of claimed maritime EDI, terminal configuration or logistics data. Continue patching of FortiGate, F5 BIG-IP, Citrix NetScaler and Cisco edge devices against known actively exploited vulnerabilities.
+              </div>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#f8f9fa; padding:14px 24px; font-size:11px; color:#666; border-top:1px solid #e0e4e8; text-align:center;">
+              Coverage window: last 24–48 hours. For ports, terminals, maritime and logistics operators.<br>
+              <span style="color:#003366; font-weight:bold;">Powered by Grok</span>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
