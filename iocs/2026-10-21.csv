@@ -1,0 +1,9 @@
+type,value,description,date,source
+ip,96.62.218.59,Siemens Software Center ClickFix campaign,2026-10-21,Siemens ProductCERT / daily brief
+domain,wizardexpensive.com,Siemens Software Center ClickFix campaign,2026-10-21,Siemens ProductCERT / daily brief
+file_extension,.SafePay,SafePay ransomware encrypted file extension,2026-10-21,CISA joint advisory
+cve,CVE-2020-3259,Cisco ASA/FTD vulnerability used in SafePay initial access,2026-10-21,CISA joint advisory
+cve,CVE-2023-20269,Cisco ASA/FTD vulnerability used in SafePay initial access,2026-10-21,CISA joint advisory
+cve,CVE-2023-27532,Veeam Backup and Replication vulnerability used in SafePay,2026-10-21,CISA joint advisory
+cve,CVE-2024-40711,Veeam Backup and Replication vulnerability used in SafePay,2026-10-21,CISA joint advisory
+cve,CVE-2024-40766,SonicWall vulnerability used in SafePay initial access,2026-10-21,CISA joint advisory
