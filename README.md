@@ -1,20 +1,14 @@
 # Ports & Logistics Threat Intel
 
-Daily threat intelligence briefs focused on cyber risks relevant to ports, terminals, maritime operations, warehousing, and logistics.
+Daily threat intelligence focused on cyber risks relevant to ports, terminals, maritime operations, warehousing, and logistics.
 
-Briefs cover ransomware, OT/ICS vulnerabilities, edge-device exploitation, and supply-chain threats with a focus on actionable information for operators in the sector.
+When a brief contains indicators of compromise, they are published here as CSV files. No HTML write-ups are stored in this repository.
 
-## Latest Brief
-**[21 October 2026](briefs/2026-10-21.html)**
-
-### Key IOCs (21 Oct)
-- IP: `96.62.218.59` (Siemens Software Center ClickFix)
-- Domain: `wizardexpensive.com` (Siemens Software Center ClickFix)
-- File extension: `.SafePay` (SafePay ransomware)
-- Older CVEs referenced in SafePay TTPs: CVE-2020-3259, CVE-2023-20269, CVE-2023-27532, CVE-2024-40711, CVE-2024-40766
+## Latest IOCs
+**[21 October 2026](iocs/2026-10-21.csv)**
 
 ## Structure
-- `briefs/YYYY-MM-DD.html` — HTML-formatted daily brief (email-safe styling).
+- `iocs/YYYY-MM-DD.csv` — Indicators of compromise (type, value, description, date, source).
 
 ## Notes
 - Content is generalised for the ports and logistics sector.
