@@ -1,0 +1,12 @@
+type,value,description,date,source
+ip,104.26.2.223,SafePay victim intrusion,2026-10-22,CISA AA26-293A
+ip,140.82.114.4,SafePay victim intrusion,2026-10-22,CISA AA26-293A
+ip,185.199.108.133,SafePay victim intrusion,2026-10-22,CISA AA26-293A
+ip,77.37.49.40,SafePay victim intrusion,2026-10-22,CISA AA26-293A
+ip,173.194.194.94,Hosting victim data,2026-10-22,CISA AA26-293A
+ip,167.235.225.149,Client login panels,2026-10-22,CISA AA26-293A
+ip,5.255.11.134,Used in exfiltration,2026-10-22,CISA AA26-293A
+ip,88.119.167.239,soc.dll command and control,2026-10-22,CISA AA26-293A
+ip,37.10.71.188,Used in exfiltration,2026-10-22,CISA AA26-293A
+hash_sha1,07353237350c35d6dc2c8f143b649cd07c71f62b,1.exe ransomware binary,2026-10-22,CISA AA26-293A
+hash_sha1,b498a2683640c983bb069fa2ea9e67cef4a3797d,Locker.dll PE32 executable,2026-10-22,CISA AA26-293A
