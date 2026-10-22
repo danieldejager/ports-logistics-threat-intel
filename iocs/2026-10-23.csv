@@ -1,0 +1,6 @@
+type,value,description,date,source
+ip,96.62.218.59,Payload hosting / C2 for Siemens Software Center CVE-2026-110936 exploitation (Romulus ClickFix),2026-10-23,Siemens ProductCERT
+domain,wizardexpensive.com,Payload hosting / C2 for Siemens Software Center CVE-2026-110936 exploitation,2026-10-23,Siemens ProductCERT
+ip,2.27.248.127,Inactive distribution of AllMyBasic.msi malware bundle,2026-10-23,Siemens ProductCERT
+sha256,f4d7c5321bb0d1bda439304a753bcf9b467b98ca53c7e9493b9c2c3451092e4a,AllMyBasic.msi malware bundle,2026-10-23,Siemens ProductCERT
+sha256,3fdcc7d7d049a89711fb31fb236940a1c5a09d899143ffd20c3c41fb1f2cf491,archive.dll malicious DLL,2026-10-23,Siemens ProductCERT
