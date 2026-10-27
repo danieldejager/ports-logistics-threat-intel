@@ -1,0 +1,7 @@
+type,value,description,date,source
+threat_actor,Everest,Ransomware/extortion group claiming Energy Storage Terminal in Singapore,2026-10-27,ransomware.live / RansomLook
+threat_actor,PLAY,Ransomware group listed Tailormade Logistics (Belgium logistics provider),2026-10-27,FalconFeeds on X
+cve,CVE-2026-114595,EPICS Base integer overflow (CVSS 9.8) potential memory corruption/RCE in ICS/OT toolkit,2026-10-27,CISA ICSA-26-300-01
+cve,CVE-2026-114596,EPICS Base improper message length validation (CVSS 8.2) DoS,2026-10-27,CISA ICSA-26-300-01
+cve,CVE-2026-109618,PHP2Shell use-after-free RCE affecting NetScaler management GUI (among other PHP deployments),2026-10-21,Citrix CTX697263 / Wiz
+cve,CVE-2026-109619,PHP2Shell related use-after-free in PHP core,2026-10-21,Citrix CTX697263
