@@ -1,0 +1,7 @@
+type,value,description,date,source
+ip,193.8.187.42,SSH staging / exfiltration host associated with FortiBleed credential harvesting,2026-10-29,Protos Labs / SOCRadar reports
+ip,85.11.187.8,Hashtopolis / API endpoint for offline cracking in FortiBleed campaign,2026-10-29,Protos Labs
+sha256,2758f4d71a2a2dfdefab81737c2d776b2a3dafe5844fdd2157e089a28447ca98,CyberStrike Harvester / harvest_orig binary hash,2026-10-29,Protos Labs / Arctic Wolf
+sha256,479ae5fd7274439ddfa27bc03298ebfdfc5ff17f6412acccf74d4dbd90d94218,Telegram hashcat bot bot.py artifact,2026-10-29,Protos Labs
+tool,FortigateSniffer,Custom Golang sniffer abusing FortiOS diagnose sniffer packet for credential harvesting,2026-10-29,SOCRadar / FortiBleed research
+tool,forticheck,FortiGate admin / SSL-VPN credential checker used in campaign,2026-10-29,SOCRadar
