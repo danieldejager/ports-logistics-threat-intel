@@ -1,0 +1,7 @@
+type,value,description,date,source
+ip,4.201.105.116,Attacker source IP for CVE-2026-58115 Node-RED/SIMATIC IoT2050 exploitation (AS8075 Microsoft, Brazil),2026-11-04,VulnCheck
+ip,85.215.73.250,Payload server hosting bot-linux-amd64 and wget.sh for Node-RED droppers,2026-11-04,VulnCheck
+url,http://85.215.73.250:8080/bot-linux-amd64,Linux bot binary download observed in Node-RED exploits,2026-11-04,VulnCheck
+url,http://85.215.73.250:8080/wget.sh,Staged shell script variant for Node-RED payload,2026-11-04,VulnCheck
+ip,45.194.90.57,Second payload server observed in Node-RED exploitation attempts,2026-11-04,VulnCheck
+url,http://45.194.90.57:38472/.sys_update,Second dropper download URL disguised as .sys_update,2026-11-04,VulnCheck
