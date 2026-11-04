@@ -1,0 +1,4 @@
+type,value,description,date,source
+ip,4.201.105.116,Attacker source IP observed exploiting CVE-2026-58115 on Node-RED/Siemens IoT2050 honeypots,2026-11-05,VulnCheck/The Hacker News
+ip,85.215.73.250,Payload host serving Linux bot binary (bot-linux-amd64) in CVE-2026-58115 exploits,2026-11-05,VulnCheck
+ip,45.194.90.57,Secondary payload host observed in CVE-2026-58115 exploitation chain,2026-11-05,VulnCheck
