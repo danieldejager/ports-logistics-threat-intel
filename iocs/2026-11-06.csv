@@ -1,0 +1,6 @@
+type,value,description,date,source
+ip,4.201.105.116,Attack source IP observed exploiting CVE-2026-58115 (Node-RED on Siemens SIMATIC IoT2050),2026-11-06,VulnCheck
+ip,85.215.73.250,Payload server for bot-linux-amd64 and wget.sh droppers (port 8080),2026-11-06,VulnCheck
+ip,45.194.90.57,Secondary payload server observed in Node-RED exploitation (port 38472),2026-11-06,VulnCheck
+url,http://85.215.73.250:8080/bot-linux-amd64,Dropper download URL for Linux bot,2026-11-06,VulnCheck
+url,http://85.215.73.250:8080/wget.sh,Staged shell script dropper variant,2026-11-06,VulnCheck
