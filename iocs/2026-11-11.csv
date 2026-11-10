@@ -1,0 +1,4 @@
+type,value,description,date,source
+ip,85.215.73.250,Payload host for CVE-2026-58115 Node-RED exploit (Linux bot download),2026-11-11,VulnCheck
+email,whitearmorrxd@proton.me,WhiteArmor contact email from Maersk claim,2026-11-11,DeXpose / threat actor statement
+session,0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67,WhiteArmor Session ID from Maersk claim,2026-11-11,DeXpose / threat actor statement
