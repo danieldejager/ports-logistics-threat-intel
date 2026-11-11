@@ -1,0 +1,5 @@
+type,value,description,date,source
+email,whitearmorrxd@proton.me,WhiteArmor contact email associated with Maersk data theft claim,2026-11-12,ransomware.live / BleepingComputer
+domain,whitearmor.cc,WhiteArmor clearnet data leak site,2026-11-12,RansomLook
+onion,whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion,WhiteArmor Tor data leak site,2026-11-12,RansomLook
+session,0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67,WhiteArmor Session messenger contact ID,2026-11-12,DeXpose / ransomware.live
