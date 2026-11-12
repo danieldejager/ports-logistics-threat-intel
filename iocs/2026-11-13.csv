@@ -1,0 +1,6 @@
+type,value,description,date,source
+email,whitearmorrxd@proton.me,WhiteArmor ransomware group contact email,2026-11-13,WhiteArmor leak site / ransomware.live
+session,0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67,WhiteArmor Session messenger ID for extortion contact,2026-11-13,WhiteArmor leak site / DeXpose
+onion,whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion,WhiteArmor Tor data leak site,2026-11-13,ransomware.live / WatchGuard
+domain,whitearmor.cc,WhiteArmor clearnet domain,2026-11-13,WatchGuard ransomware tracker
+protocol,TCP/102,S7comm protocol port used by AI-assisted targeting of Siemens S7 PLCs (AA26-231A),2026-11-13,CISA AA26-231A
