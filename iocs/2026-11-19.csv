@@ -1,0 +1,13 @@
+type,value,description,date,source
+ip,93.152.223.30,tcherber C2 for Rust loader/stealer/HVNC,2026-11-19,Cyderes Howler Cell
+ip,93.152.220.87,tcherber additional C2,2026-11-19,Cyderes Howler Cell
+ip,158.94.209.138,tcherber Standalone C2 Panel v3,2026-11-19,Cyderes Howler Cell
+ip,45.139.84.200,Fake Freight Portals MeshCentral server,2026-11-19,ANY.RUN
+ip,87.120.104.213,Fake Freight Portals CastleRAT C2,2026-11-19,ANY.RUN
+domain,rehubcom.pro,Forum advertising tcherber VPN access and malware,2026-11-19,Cyderes Howler Cell
+domain,dotcompanyinfo.com,HelloFriends phishing / SAFER clone,2026-11-19,ANY.RUN
+domain,update-dat.com,Fake DAT portal (Fake Freight Portals),2026-11-19,ANY.RUN
+domain,termsconditionsrelease.pro,Malicious WebDAV host for Fake Freight Portals,2026-11-19,ANY.RUN
+sha256,6bddf59e2a5065255cfc90d2e2e66e3bfd4a7cbf4e0b6341b4da93b574cc4f53,setup.exe (fake Windows Update for tcherber),2026-11-19,Cyderes Howler Cell
+sha256,abd43578b135df61f49844087af0b372ae10b2f27721ad6ba09710760ab0b240,Enigma ransomware binary,2026-11-19,Cyderes Howler Cell
+email,Enigma1@aol.com,Enigma ransomware contact,2026-11-19,Cyderes Howler Cell
