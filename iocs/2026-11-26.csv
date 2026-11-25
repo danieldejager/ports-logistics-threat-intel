@@ -1,0 +1,5 @@
+type,value,description,date,source
+email,whitearmorrxd@proton.me,WhiteArmor ransomware contact email,2026-11-26,RansomLook / public claims
+email,whitearmorxd@onionmail.org,WhiteArmor alternative contact email,2026-11-26,RansomLook
+onion,whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion,WhiteArmor data leak site onion address,2026-11-26,RansomLook
+session,0547b7f96d469ecb332e89d0108e71c92df5bacff6c4ed5b9801ab5fffe872ee67,WhiteArmor Session messenger ID from claims,2026-11-26,Public ransomware claims
