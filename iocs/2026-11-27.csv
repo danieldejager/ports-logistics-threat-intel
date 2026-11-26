@@ -1,0 +1,5 @@
+type,value,description,date,source
+cve,CVE-2026-24858,FortiGate/Fortinet FortiCloud SSO authentication bypass actively exploited in maritime campaigns,2026-11-27,CISA KEV / Fortinet PSIRT / WSJ reporting
+cve,CVE-2025-25252,FortiGate SSL VPN SAML session replay vulnerability referenced in maritime alerts,2026-11-27,USCG/FBI Maritime Cyber Alert
+onion,whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion,WhiteArmor ransomware data leak site,2026-11-27,isMalicious / public tracking
+email,whitearmorrxd@proton.me,WhiteArmor contact email from prior claims,2026-11-27,RansomLook
