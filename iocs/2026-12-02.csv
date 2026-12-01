@@ -1,0 +1,9 @@
+type,value,description,date,source
+ip,141.11.164.153,Dedicated Engineering Workstation used by CyberAv3ngers / TGR-STA-1128 for multi-vendor OT tooling,2026-12-02,Unit 42
+ip,185.225.17.225,Active EtherNet/IP targeting host associated with CyberAv3ngers campaign,2026-12-02,Unit 42
+ip,88.80.150.200,Cloned image node under actor control since Jan 2024 (BelCloud),2026-12-02,Unit 42
+ip,185.82.73.175,Bridge node linking deployment clusters for TGR-STA-1128,2026-12-02,Unit 42
+ip,175.110.121.108,Sandbox node in WorldStream cluster with OPC-UA,2026-12-02,Unit 42
+ip,193.187.148.113,Disposable OT node associated with CyberAv3ngers infrastructure,2026-12-02,Unit 42 / open sources
+certificate,CN=WIN-UIFT12B70G4,Self-signed RDP certificate subject used across cloned VMs by TGR-STA-1128,2026-12-02,Unit 42
+certificate,CN=DESKTOP-BOE5MUC,RDP certificate subject observed on Cluster 1 engineering hosts,2026-12-02,Unit 42
