@@ -1,0 +1,10 @@
+type,value,description,date,source
+ip,185.82.73.164,TGR-STA-1128 / CyberAv3ngers Cluster 1 (NL) EtherNet/IP node,2026-12-03,Unit 42 Palo Alto
+ip,185.82.73.175,TGR-STA-1128 bridge host Cluster 1,2026-12-03,Unit 42 Palo Alto
+ip,185.225.17.225,TGR-STA-1128 active infrastructure probing TCP 44818,2026-12-03,Unit 42 Palo Alto
+ip,88.80.150.200,TGR-STA-1128 BelCloud host under control since Jan 2024,2026-12-03,Unit 42 Palo Alto
+ip,141.11.164.153,TGR-STA-1128 dedicated engineering workstation Switzerland,2026-12-03,Unit 42 Palo Alto
+hostname,DESKTOP-BOE5MUC,TGR-STA-1128 RDP and CIP product name Cluster 1,2026-12-03,Unit 42 Palo Alto
+hostname,WIN-UIFT12B70G4,TGR-STA-1128 self-signed RDP certificate CN,2026-12-03,Unit 42 Palo Alto
+sha256,6641e154aeabb9bd9a19ac385a90233c177541635f8c1d873365f434c580d4aa,TGR-STA-1128 Cluster 2 WorldStream RDP certificate,2026-12-03,Unit 42 Palo Alto
+sha256,8a4dda1f502269be2d2c21ad97fdbe732a8bb17936c04eb75ed680c553178529,TGR-STA-1128 Cluster 2 BelCloud RDP certificate,2026-12-03,Unit 42 Palo Alto
