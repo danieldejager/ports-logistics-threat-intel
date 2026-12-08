@@ -1,0 +1,6 @@
+type,value,description,date,source
+cve,CVE-2026-135278,Siemens Mendix Runtime session management - deactivated user retains session access,2026-12-08,CISA ICSA-26-342-09
+cve,CVE-2026-133110,Siemens SIMATIC S7 PLCs Web Server multiple vulnerabilities in previous web pages,2026-12-08,Siemens SSA-289944
+cve,CVE-2026-135681,Siemens SIMATIC S7 PLCs Web Server vulnerability,2026-12-08,Siemens SSA-289944
+cve,CVE-2026-136204,Siemens SIMATIC S7 PLCs Web Server vulnerability,2026-12-08,Siemens SSA-289944
+incident,Transnet-Navis-TOS-malware,Malware infection in Transnet Port Terminals Navis TOS affecting 5 container terminals in South Africa,2026-12-04,Transnet / SecurityWeek / Infosecurity Magazine
