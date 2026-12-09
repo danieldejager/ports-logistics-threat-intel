@@ -1,0 +1,2 @@
+type,value,description,date,source
+malware,TURNTAG,Python-based ICS malware used by STRUVITE threat group to alter configuration values, alarm and safety settings on internet-exposed Rockwell CompactLogix PLCs without requiring exploits or credentials,2026-12-09,Dragos / The Hacker News
