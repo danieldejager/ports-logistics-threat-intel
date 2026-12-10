@@ -1,0 +1,6 @@
+type,value,description,date,source
+ip,166.88.100.226,Attacker source IP associated with exploitation of CVE-2026-147577 on FortiManager,2026-12-11,Fortinet FG-IR-26-290
+ip,13.193.195.208,Attacker source IP associated with exploitation of CVE-2026-147577 on FortiManager,2026-12-11,Fortinet FG-IR-26-290
+ip,96.126.191.254,Attacker source IP associated with exploitation of CVE-2026-147577 on FortiManager,2026-12-11,Fortinet FG-IR-26-290
+ip,107.149.105.246,Attacker source IP associated with exploitation of CVE-2026-147577 on FortiManager,2026-12-11,Fortinet FG-IR-26-290
+file,/tmp/a_auth_keys.bak,Filesystem artifact left by attackers exploiting CVE-2026-147577; check with diagnose system filesystem list tmp,2026-12-11,Fortinet FG-IR-26-290
