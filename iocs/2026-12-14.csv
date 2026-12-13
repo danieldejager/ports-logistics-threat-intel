@@ -1,0 +1,13 @@
+type,value,description,date,source
+IP,149.104.111.71,NemesIIS malware download host (/x, /nw.exe),2026-12-14,Kaseya/Huntress
+IP,180.71.194.241,NemesIIS miner download (ports 4999/5999/8889),2026-12-14,Kaseya
+IP,132.243.175.158,NemesIIS remote-access implant download (port 8008),2026-12-14,Kaseya
+Domain,nemesis-relay.infraestrutura-dab.workers.dev,NemesIIS PowerShell loader (/nc.ps1),2026-12-14,Lupovis
+Domain,nemesis-relay.coral-86-2.workers.dev,NemesIIS PowerShell loader (/nc.ps1),2026-12-14,Lupovis
+SHA256,30f1d6969e87afd2412be26dcd1bf2327345a76f718c40bddd5691f6123d28a2,Coin miner associated with NemesIIS,2026-12-14,Kaseya
+SHA256,0c1abd84493b0f6b8599c643fdfa448c3f48b50035f2df16e09f4d1f803e39b7,Mallox ransomware payload (NemesIIS related),2026-12-14,Kaseya
+CVE,CVE-2026-145717,F5 BIG-IP APM unauthenticated RCE when VDI profile configured (actively exploited),2026-12-14,F5/CISA KEV
+Path,/etc/bigstart/scripts/wocplugin,F5 startup script modification indicator for CVE-2026-145717,2026-12-14,F5 advisory
+Path,/etc/bigstart/scripts/wocplugin.startup.pre,F5 startup script modification indicator for CVE-2026-145717,2026-12-14,F5 advisory
+Extension,.sorry,Encrypted file extension used in NemesIIS-to-ransomware cases,2026-12-14,Huntress/Lupovis
+Filename,README.md,Ransom note observed in NemesIIS ransomware deployments,2026-12-14,Huntress
