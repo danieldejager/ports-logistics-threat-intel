@@ -1,0 +1,3 @@
+type,value,description,date,source
+domain,portgbr.com,Akira ransomware claimed Port of Greater Baton Rouge (listed 2026-12-10; noted in context of group disruption),2026-12-15,ransomware.live
+note,N/A,No new specific malware IOCs or C2s published in the Akira disruption announcement or recent logistics claims,2026-12-15,DOJ/Europol
