@@ -1,0 +1,2 @@
+type,value,description,date,source
+note,no-new-iocs,"No new indicators of compromise identified in the 16 December 2026 daily threat intel brief. Focus was on CISA ICS advisories and Transnet recovery update.",2026-12-16,Daily Threat Intel Brief
