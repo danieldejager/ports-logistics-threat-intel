@@ -1,0 +1,2 @@
+type,value,description,date,source
+ip,85.137.49.94,Source IP observed exploiting Citrix NetScaler SVM CVE-2026-141110 (authentication bypass) against Defused Cyber decoy,2026-12-15,Defused Cyber / i10x.ai
