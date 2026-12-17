@@ -1,0 +1,13 @@
+type,value,description,date,source
+ip,159.26.103.4,Source IP observed exploiting FortiWeb CVE-2026-142383 and planting admin account atlas_poc_c7e7f496,2026-12-15,Lava Security
+ip,159.26.119.4,Source IP observed exploiting FortiWeb CVE-2026-142383 and planting admin accounts e74392a7 and 2254f1f9,2026-12-15,Lava Security
+ip,5.253.204.199,Source IP observed exploiting FortiWeb CVE-2026-142383 and planting admin account test_admin,2026-12-15,Lava Security
+ip,27.100.38.10,Source IP observed exploiting FortiWeb CVE-2026-142383 and planting admin account wafadmin,2026-12-15,Lava Security
+ip,45.76.69.213,Source IP observed exploiting FortiWeb CVE-2026-142383 and planting admin account sys_admin,2026-12-15,Lava Security
+ip,194.127.166.240,Source IP that logged in with planted FortiWeb admin and stole configuration,2026-12-16,Lava Security
+username,atlas_poc_c7e7f496,Rogue FortiWeb administrator account planted via CVE-2026-142383,2026-12-15,Lava Security
+username,e74392a7,Rogue FortiWeb administrator account planted via CVE-2026-142383,2026-12-15,Lava Security
+username,2254f1f9,Rogue FortiWeb administrator account planted via CVE-2026-142383,2026-12-15,Lava Security
+username,test_admin,Rogue FortiWeb administrator account planted via CVE-2026-142383,2026-12-15,Lava Security
+username,wafadmin,Rogue FortiWeb administrator account planted via CVE-2026-142383,2026-12-15,Lava Security
+username,sys_admin,Rogue FortiWeb administrator account planted via CVE-2026-142383,2026-12-15,Lava Security
