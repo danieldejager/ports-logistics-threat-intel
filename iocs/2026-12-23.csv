@@ -1,0 +1,27 @@
+type,value,description,date,source
+ip,43.129.162.44,Suspected malicious IP linked to Ivanti ITSM Storm-3429 credential abuse (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.132.115.221,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.132.131.52,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.132.192.10,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.132.193.105,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.132.198.185,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.135.15.21,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.135.19.148,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.135.41.35,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.135.87.132,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.135.107.74,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.135.107.146,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.154.207.124,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.159.193.195,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.162.132.81,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.162.133.89,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,43.162.217.241,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,101.32.72.225,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,101.32.76.2,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,101.32.202.214,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,101.32.207.229,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,124.156.107.54,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,129.226.67.248,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,150.109.104.46,Suspected malicious IP linked to Ivanti ITSM Storm-3429 (Tencent-hosted),2026-12-22,Ivanti KB
+ip,2.26.80.51,Compromised hosts contacted CyberStrikeAI console,2026-12-22,Microsoft Security Research
+domain,internet-money.xyz,Domain associated with CyberStrikeAI console IP,2026-12-22,Microsoft Security Research
