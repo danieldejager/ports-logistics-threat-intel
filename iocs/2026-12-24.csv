@@ -1,0 +1,14 @@
+type,value,description,date,source
+domain,cargo-portal-europe.com,Fake Google Play page distributing CorpMDM Android spyware impersonating IC Transport freight app,2026-12-24,Cyble
+domain,gps-trucking.com,Fake fleet-tracking website delivering PavinLoader Windows payload via ZIP,2026-12-24,Cyble
+domain,carriers-access.com,GGOL live MFA phishing console domain,2026-12-24,Cyble
+domain,registrations-logistics.com,GGOL live MFA phishing console domain,2026-12-24,Cyble
+domain,eurotransportportal.com,GGOL live MFA phishing console domain,2026-12-24,Cyble
+ip,13.63.66.26,Shared AWS host for Cargo Hijack campaign infrastructure,2026-12-24,Cyble
+ip,69.55.61.82,C2 server for CorpMDM Android spyware (port 3456),2026-12-24,Cyble
+hash_sha256,f86aaa903207427491c4c728049befce7f2dca88824032d42fb983eb286a5ec8,CorpMDM APK (cargo-portal.apk) SHA-256,2026-12-24,Cyble
+ip,166.88.100.226,Source IP observed in CVE-2026-147577 FortiManager exploitation,2026-12-24,Fortinet
+ip,13.193.195.208,Source IP observed in CVE-2026-147577 FortiManager exploitation,2026-12-24,Fortinet
+ip,96.126.191.254,Source IP observed in CVE-2026-147577 FortiManager exploitation,2026-12-24,Fortinet
+ip,107.149.105.246,Source IP observed in CVE-2026-147577 FortiManager exploitation,2026-12-24,Fortinet
+file,/tmp/a_auth_keys.bak,File added on compromised FortiManager devices (CVE-2026-147577),2026-12-24,Fortinet
