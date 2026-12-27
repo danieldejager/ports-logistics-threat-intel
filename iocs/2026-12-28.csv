@@ -1,0 +1,2 @@
+type,value,description,date,source
+note,no-new-iocs,No new specific indicators of compromise identified in the last 24-48 hours related to in-scope threats.,2026-12-28,Internal assessment
