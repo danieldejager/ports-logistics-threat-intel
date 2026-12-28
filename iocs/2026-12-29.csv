@@ -1,0 +1,6 @@
+type,value,description,date,source
+username,forticloud-sync,Rogue FortiGate super_admin account recreated daily via Automation Stitch in Contracon campaign,2026-12-29,SOCRadar
+file_extension,.t3zkep,Encrypted file extension used by Contracon ransomware (modified The Gentlemen),2026-12-29,SOCRadar
+filename,README-CONTRACON.txt,Ransom note dropped by Contracon ransomware,2026-12-29,SOCRadar
+domain,wasp7s3zs46vu5speix3okpm46u775nzzuf6li64w4jduvr4vy2gnlid.onion,Wasp ransomware leak site (emerging group listing logistics victims),2026-12-29,ransomware.live / Breachsense
+cve,CVE-2026-155261,Rocket Terminal Emulator Web Edition unauthenticated WebSocket proxy to internal hosts (actively exploited; KEV),2026-12-29,CISA KEV
