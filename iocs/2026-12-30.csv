@@ -1,0 +1,18 @@
+type,value,description,date,source
+ip,185.103.164.75,Contracon operator staging server (AlexHost AS200019),2026-12-30,SOCRadar
+ip,109.104.134.209,FortiGate automation webhook destination /exfil,2026-12-30,SOCRadar
+hash-sha256,470d681572ffde9b13e680d069be86bbba37120e4855e64efadc7aeb7cdf699d,Contracon ESXi locker (Gentlemen C build),2026-12-30,SOCRadar
+hash-sha256,bb626ee6b8d82368f9e4cf08903d2b61d386303aa2ccf979140ce1c79268aac8,Contracon Windows locker (Gentlemen Go build),2026-12-30,SOCRadar
+email,contraconsu@proton.me,Contracon ransom note contact,2026-12-30,SOCRadar
+filename,README-CONTRACON.txt,Contracon ransom note,2026-12-30,SOCRadar
+extension,.t3zkep,Contracon encrypted file extension,2026-12-30,SOCRadar
+account,forticloud-sync,Rogue FortiGate super_admin recreated by Automation Stitch,2026-12-30,SOCRadar
+stitch,Automatically Syncing,Malicious FortiOS Automation Stitch for persistence,2026-12-30,SOCRadar
+ip,69.55.61.82,CorpMDM C2 (port 3456),2026-12-30,Cyble CRIL
+ip,13.63.66.26,AWS host for CorpMDM/PavinLoader/GGOL distribution,2026-12-30,Cyble CRIL
+domain,cargo-portal-europe.com,Fake Google Play page distributing CorpMDM APK,2026-12-30,Cyble CRIL
+domain,gps-trucking.com,Fake fleet-tracking site delivering PavinLoader ZIP,2026-12-30,Cyble CRIL
+domain,carriers-access.com,GGOL real-time phishing console domain,2026-12-30,Cyble CRIL
+domain,registrations-logistics.com,GGOL phishing domain,2026-12-30,Cyble CRIL
+hash-sha256,f86aaa903207427491c4c728049befce7f2dca88824032d42fb983eb286a5ec8,cargo-portal.apk (CorpMDM call-forwarding variant),2026-12-30,Cyble CRIL
+hash-sha256,e1931b65c2701c6ef4169b80fd9657c3121db261eafcf9401fe64fb07aeec39c,PhoneNumbers.dll (PavinLoader),2026-12-30,Cyble CRIL
