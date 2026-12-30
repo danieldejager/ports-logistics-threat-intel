@@ -1,0 +1,6 @@
+type,value,description,date,source
+cve,CVE-2026-19490,"Citrix NetScaler ADC/Gateway authentication bypass (CVSS 9.3) actively exploited for unauthenticated session theft",2026-12-31,SOCRadar / CISA KEV
+http_pattern,RelayState value starting with Y3R4P,"Base64 of ctx= used in POST to /cgi/samlauth for CVE-2026-19490",2026-12-31,SOCRadar
+log_string,"pitboss and NSPPE in failed login name","Forged crash indicator associated with chained exploitation of CVE-2026-88771",2026-12-31,SOCRadar
+log_string,"Four alphanumerics + five hex digits then @b= or @echo","Format of planted login names observed in the campaign",2026-12-31,SOCRadar
+user_agent,Mozilla/5.0,"Bare user agent sent with planting requests in the NetScaler campaign",2026-12-31,SOCRadar
