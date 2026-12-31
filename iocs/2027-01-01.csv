@@ -1,0 +1,6 @@
+type,value,description,date,source
+cve,CVE-2026-19490,"Unauthenticated SAML authentication bypass in Citrix NetScaler ADC and Gateway (CVSS 9.3). Mass exploitation campaign on 24 Dec 2026 obtained sessions on 94 of 9337 scanned endpoints.",2027-01-01,SOCRadar/Ostorlab
+http_path,/cgi/samlauth,Endpoint targeted for CVE-2026-19490 exploit (POST with crafted RelayState),2027-01-01,SOCRadar
+log_pattern,RelayState starting with Y3R4P,Base64 indicator of exploit attempt for CVE-2026-19490,2027-01-01,SOCRadar
+log_string,pitboss,Forged crash line associated with follow-on attempts involving CVE-2026-88771,2027-01-01,SOCRadar
+user_agent,Mozilla/5.0,Bare user agent observed with planting requests in the campaign,2027-01-01,SOCRadar
